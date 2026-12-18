@@ -79,6 +79,8 @@ CRYPTO_RECEIVER_BTC=bc1qsamplebtcwalletaddressforpassiqevents
 # Start development server with hot-reload
 npm run dev
 
+
+all functions is fully available!!!!
 # Or standard production start
 npm start
 ```
